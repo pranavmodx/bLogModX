@@ -21,11 +21,11 @@ tly listening to these, I decided it was high time to do something about it or I
 
 I wrote a small Python script using Al Sweigart’s [pyAutoGUI](https://pyautogui.readthedocs.io/en/latest/) module, a cross-platform GUI automation for “human beings” (as given in their docs :D). It was indeed fun writing it. The joy of writing programs which actually find a proper use is very satisfying. Well, enough said. Let’s take a look at the code.
 
-![](https://cdn-images-1.medium.com/max/2000/1*nxgK3JNlRXjLOZQVRImoEQ.png)
+![](/images/articles/pydespotify/01.png)
 
 The first step is to ensure Spotify is open and active on the screen. This enables pyAutoGUI to locate stuff on the app.
 
-![](https://cdn-images-1.medium.com/max/2000/1*2XYjWASjkO0GgKnvNF4jVw.png)
+![](/images/articles/pydespotify/02.png)
 
 Second is to identify when an ad is playing. I did this by taking screenshots of the ad’s duration.
 

@@ -19,7 +19,7 @@ I did not have any experience working with a team and I really wanted to collabo
 
 With some luck, I was able to form a team consisting of a UI/UX Designer + Frontend Developer — Naseem Shah, a sophomore like me, from CUSAT and a Machine Learning Engineer + Backend Developer — Kurian Benoy and myself, a wannabe Fullstack Developer.
 
-![Team — Tech Titans : Kurian (left), Pranav (center) and Naseem (right)](https://cdn-images-1.medium.com/max/2560/1*lL_kYsZONeTvWC2hIy2lUQ.jpeg)*Team — Tech Titans : Kurian (left), Pranav (center) and Naseem (right)*
+![Team — Tech Titans : Kurian (left), Pranav (center) and Naseem (right)](/images/articles/inout-hackathon/01.jpg)*Team — Tech Titans : Kurian (left), Pranav (center) and Naseem (right)*
 
 We registered as a team (individual registration is also possible) as that way we had higher chance of getting accepted. We registered on the third last day of deadline and surprisingly got selected by the next day.
 
@@ -29,9 +29,9 @@ We set off to Bangalore at 6pm on 18th October and reached early morning at 8:30
 
 We met our fellow MECians Aswin G, Aswin M Prabhu, Joyal A Johney, Joel V Zachariah and Adarsh S at the registration desk and greeted each other. Coincidentally, we MECians (7) had more participation than IIT Roorkee (6) in a Hackathon which is mostly attended by students from top tier colleges.
 
-![Team — Syndicate : Aswin M Prabhu (left), Aswin G (center) and Joyal (right)](https://cdn-images-1.medium.com/max/2560/1*nbkJvjQnhLCMrCz2jyMBVA.jpeg)*Team — Syndicate : Aswin M Prabhu (left), Aswin G (center) and Joyal (right)*
+![Team — Syndicate : Aswin M Prabhu (left), Aswin G (center) and Joyal (right)](/images/articles/inout-hackathon/02.jpg)*Team — Syndicate : Aswin M Prabhu (left), Aswin G (center) and Joyal (right)*
 
-![Team — Monks_from_the_south : Ashutosh (IIT, Bombay) (left), Joel (center) and Adarsh S (right)](https://cdn-images-1.medium.com/max/2560/1*tIgQ_88hL9EfNJtvdpI0gg.jpeg)*Team — Monks_from_the_south : Ashutosh (IIT, Bombay) (left), Joel (center) and Adarsh S (right)*
+![Team — Monks_from_the_south : Ashutosh (IIT, Bombay) (left), Joel (center) and Adarsh S (right)](/images/articles/inout-hackathon/03.jpg)*Team — Monks_from_the_south : Ashutosh (IIT, Bombay) (left), Joel (center) and Adarsh S (right)*
 
 The event started off with a series of talk sessions on various technical aspects and technologies used in companies. We were tired and bored after a few talks and were desperately in need of an idea for the hackathon. We brainstormed many ideas and tried to cover all the intricacies revolving around each idea and dismissed the ideas which already had a solution or which were impractical to be built in a span of 24 hours with the limited knowledge we had for its implementation.
 
@@ -63,4 +63,4 @@ I met and talked to a lot of people around there and gathered their insights and
 
 Besides, the fact that the expenses for the 2 day journey were close to nil and also that we got free t-shirts, a hoodie, books and some super cool stickers is worth something in itself.
 
-![Hackathons are just too good to be missed!](https://cdn-images-1.medium.com/max/2560/1*_omWkTrDEcbTLTItFvwo4A.jpeg)*Hackathons are just too good to be missed!*
+![Hackathons are just too good to be missed!](/images/articles/inout-hackathon/04.jpg)*Hackathons are just too good to be missed!*

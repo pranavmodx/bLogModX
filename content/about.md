@@ -1,8 +1,10 @@
 +++
 title = "About"
-description = "Pranav Shridhar is a pre-final year Computer Science Engineering student at Govt. Model Engineering College, Kochi. He loves coding, chess and piano. Likes reading, occasionally writes blog posts and has a good taste for music. Look around to see if something interests you here."
+description = "Pranav Shridhar writes about software projects, books, and things he tries along the way."
 date = "2021-04-10"
 author = "Pranav Shridhar"
 +++
 
-Pranav Shridhar is a pre-final year Computer Science Engineering student at Govt. Model Engineering College, Kochi. He loves coding, chess and piano. Likes reading, occasionally writes blog posts and has a good taste for music. Look around to see if something interests you here.
+I’m Pranav Shridhar. I write about the software I build, the books I read, and experiments like learning to draw digitally. Outside of coding and writing, I play chess and piano.
+
+You can find my projects and talks on my [portfolio](https://pranav.dev/).

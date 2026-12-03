@@ -27,6 +27,11 @@
   url = "about/"
   weight = -107
 
+[[main]]
+  name = "Portfolio"
+  url = "https://pranav.dev/"
+  weight = -106
+
 # social menu links
 
 [[social]]
