@@ -9,5 +9,9 @@ command = """\
   tar -xzf dart-sass.tar.gz && \
   rm dart-sass.tar.gz && \
   export PATH="$PWD/dart-sass:$PATH" && \
-  hugo --gc --minify --baseURL "${DEPLOY_PRIME_URL:-https://blog.pranav.dev/}"
+  case "${CONTEXT:-}:${BRANCH:-}" in
+    branch-deploy:master) hugo --gc --minify ;;
+    deploy-preview:*|branch-deploy:*) hugo --gc --minify --baseURL "$DEPLOY_PRIME_URL" ;;
+    *) hugo --gc --minify ;;
+  esac
   """

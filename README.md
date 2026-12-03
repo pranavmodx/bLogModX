@@ -19,5 +19,5 @@ Open `http://localhost:1313/`. Edit articles in `content/post/` and site styles 
 hugo --gc --minify --baseURL https://blog.pranav.dev/
 ```
 
-Netlify installs the pinned Dart Sass release, builds with Hugo, and publishes `public/`. The build uses the deploy's URL for absolute asset links, including on previews. Keep `public/` and `resources/_gen/` out of Git.
+Netlify installs the pinned Dart Sass release, builds with Hugo, and publishes `public/`. Production and the `master` branch build use the site's configured public URL. Deploy Previews and other branch builds use their Netlify URLs. Styles and scripts use same-origin paths. Keep `public/` and `resources/_gen/` out of Git.
 
